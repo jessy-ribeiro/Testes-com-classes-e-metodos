@@ -7,7 +7,7 @@ describe('classe que possua dois métodos, realizar pagamento e consultar o últ
     const pagamento = new Pagamento();
 
     //Act
-    pagamento.realizar('0987-7656-3480', 'Marte', 99.00,);
+    pagamento.realizar('0987-7656-3480', 'Marte', 99.00);
     pagamento.realizar('0987-7656-3475', 'Samar', 156.87);
     const resultado = pagamento.consultar();
 
